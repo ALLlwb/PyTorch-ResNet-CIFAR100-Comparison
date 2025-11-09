@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# PyTorch Data - 确保这一行存在且正确
+data/
+
+# OS and Editor
+.DS_Store
+.vscode/
+*~
